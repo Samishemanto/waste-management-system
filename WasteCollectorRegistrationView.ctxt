@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=WasteCollectorRegistrationView
+comment0.text=\r\n\ WasteCollectorRegistrationView\ -\ JavaFX\ UI\ for\ waste\ collector\ registration\r\n
+comment1.params=
+comment1.target=WasteCollectorRegistrationView()
+comment2.params=
+comment2.target=javafx.scene.layout.VBox\ createHeader()
+comment3.params=
+comment3.target=javafx.scene.layout.VBox\ createForm()
+comment4.params=
+comment4.target=void\ handleRegister()
+comment5.params=
+comment5.target=void\ handleCancel()
+comment6.params=
+comment6.target=void\ closeWindow()
+numComments=7

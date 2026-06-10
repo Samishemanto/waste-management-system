@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=AppStarter
+comment0.text=\r\n\ AppStarter\ -\ Simple\ class\ to\ start\ the\ application\ in\ BlueJ\r\n\ This\ avoids\ the\ JavaFX\ application\ lifecycle\ issues\r\n
+comment1.params=
+comment1.target=void\ startApp()
+comment1.text=\r\n\ Simple\ method\ to\ start\ the\ application\ from\ BlueJ\r\n\ Call\ this\ method\ directly\ from\ BlueJ's\ object\ menu\r\n
+numComments=2

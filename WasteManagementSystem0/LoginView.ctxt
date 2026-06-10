@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=LoginView
+comment0.text=\r\n\ LoginView\ -\ JavaFX\ UI\ for\ the\ login\ screen\r\n
+comment1.params=
+comment1.target=LoginView()
+comment2.params=
+comment2.target=void\ handleLogin()
+comment3.params=
+comment3.target=void\ showRegistrationForm()
+comment4.params=
+comment4.target=void\ showResidentRegistrationDialog()
+comment5.params=
+comment5.target=void\ showWasteCollectorRegistrationDialog()
+numComments=6

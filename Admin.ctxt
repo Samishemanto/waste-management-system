@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=Admin
+comment0.text=\r\n\ Admin\ -\ Class\ representing\ an\ administrator\ user\ in\ the\ system\r\n
+comment1.params=
+comment1.target=Admin()
+comment10.params=
+comment10.target=int\ getTotalNonRecyclableBinsCollected()
+comment2.params=
+comment2.target=Admin\ getInstance()
+comment3.params=request\ collector
+comment3.target=boolean\ assignWasteCollector(PickupRequest,\ WasteCollector)
+comment4.params=
+comment4.target=java.util.ArrayList\ getAllResidents()
+comment5.params=
+comment5.target=java.util.ArrayList\ getAllWasteCollectors()
+comment6.params=
+comment6.target=java.util.ArrayList\ getAllPickupRequests()
+comment7.params=
+comment7.target=java.util.ArrayList\ getAllReviews()
+comment8.params=
+comment8.target=double\ getTotalEarnings()
+comment9.params=
+comment9.target=int\ getTotalRecyclableBinsCollected()
+numComments=11

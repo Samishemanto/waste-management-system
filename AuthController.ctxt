@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=AuthController
+comment0.text=\r\n\ AuthController\ -\ Handles\ authentication\ and\ user\ registration\r\n
+comment1.params=email\ password
+comment1.target=User\ authenticate(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ Authenticate\ a\ user\ with\ email\ and\ password\r\n\ @param\ email\ The\ user's\ email\r\n\ @param\ password\ The\ user's\ password\r\n\ @return\ The\ authenticated\ User\ object,\ or\ null\ if\ authentication\ fails\r\n
+comment2.params=name\ email\ password\ phoneNumber\ address\ houseNumber
+comment2.target=Resident\ registerResident(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.text=\r\n\ Register\ a\ new\ resident\r\n\ @param\ name\ Resident's\ name\r\n\ @param\ email\ Resident's\ email\r\n\ @param\ password\ Resident's\ password\r\n\ @param\ phoneNumber\ Resident's\ phone\ number\r\n\ @param\ address\ Resident's\ address\r\n\ @param\ houseNumber\ Resident's\ house\ number\r\n\ @return\ The\ newly\ created\ Resident\ object,\ or\ null\ if\ registration\ fails\r\n
+comment3.params=name\ email\ password\ phoneNumber
+comment3.target=WasteCollector\ registerWasteCollector(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment3.text=\r\n\ Register\ a\ new\ waste\ collector\r\n\ @param\ name\ Waste\ collector's\ name\r\n\ @param\ email\ Waste\ collector's\ email\r\n\ @param\ password\ Waste\ collector's\ password\r\n\ @param\ phoneNumber\ Waste\ collector's\ phone\ number\r\n\ @return\ The\ newly\ created\ WasteCollector\ object,\ or\ null\ if\ registration\ fails\r\n
+numComments=4

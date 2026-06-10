@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=ResidentController
+comment0.text=\r\n\ ResidentController\ -\ Handles\ operations\ for\ resident\ users\r\n
+comment1.params=resident\ recyclableBins\ nonRecyclableBins\ notes
+comment1.target=PickupRequest\ createPickupRequest(Resident,\ int,\ int,\ java.lang.String)
+comment1.text=\r\n\ Create\ a\ new\ pickup\ request\r\n\ @param\ resident\ The\ resident\ making\ the\ request\r\n\ @param\ recyclableBins\ Number\ of\ recyclable\ bins\r\n\ @param\ nonRecyclableBins\ Number\ of\ non-recyclable\ bins\r\n\ @param\ notes\ Additional\ notes\ for\ the\ pickup\r\n\ @return\ The\ created\ PickupRequest\ object\r\n
+comment2.params=resident\ request
+comment2.target=boolean\ cancelPickupRequest(Resident,\ PickupRequest)
+comment2.text=\r\n\ Cancel\ a\ pickup\ request\r\n\ @param\ resident\ The\ resident\ canceling\ the\ request\r\n\ @param\ request\ The\ pickup\ request\ to\ cancel\r\n\ @return\ true\ if\ successful,\ false\ otherwise\r\n
+comment3.params=resident\ request\ rating\ comment
+comment3.target=Review\ submitReview(Resident,\ PickupRequest,\ int,\ java.lang.String)
+comment3.text=\r\n\ Submit\ a\ review\ for\ a\ completed\ pickup\r\n\ @param\ resident\ The\ resident\ submitting\ the\ review\r\n\ @param\ request\ The\ pickup\ request\ being\ reviewed\r\n\ @param\ rating\ The\ rating\ (1-5)\r\n\ @param\ comment\ The\ review\ comment\r\n\ @return\ The\ created\ Review\ object,\ or\ null\ if\ the\ request\ is\ not\ completed\r\n
+comment4.params=resident
+comment4.target=java.util.ArrayList\ getPickupRequests(Resident)
+comment4.text=\r\n\ Get\ all\ pickup\ requests\ for\ a\ resident\r\n\ @param\ resident\ The\ resident\r\n\ @return\ List\ of\ pickup\ requests\r\n
+comment5.params=resident
+comment5.target=double\ getTotalSpent(Resident)
+comment5.text=\r\n\ Get\ the\ total\ amount\ spent\ by\ a\ resident\r\n\ @param\ resident\ The\ resident\r\n\ @return\ Total\ amount\ spent\r\n
+comment6.params=recyclableBins\ nonRecyclableBins
+comment6.target=double\ calculateCost(int,\ int)
+comment6.text=\r\n\ Calculate\ the\ cost\ of\ a\ pickup\ request\r\n\ @param\ recyclableBins\ Number\ of\ recyclable\ bins\r\n\ @param\ nonRecyclableBins\ Number\ of\ non-recyclable\ bins\r\n\ @return\ Total\ cost\r\n
+numComments=7

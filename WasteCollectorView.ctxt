@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=WasteCollectorView
+comment0.text=\r\n\ WasteCollectorView\ -\ JavaFX\ UI\ for\ the\ waste\ collector\ dashboard\r\n
+comment1.params=collector
+comment1.target=WasteCollectorView(WasteCollector)
+comment10.params=
+comment10.target=void\ handleAcceptRequest()
+comment2.params=
+comment2.target=javafx.scene.layout.VBox\ createHeader()
+comment3.params=
+comment3.target=javafx.scene.layout.VBox\ createAssignedRequestsView()
+comment4.params=
+comment4.target=javafx.scene.layout.VBox\ createPendingRequestsView()
+comment5.params=
+comment5.target=javafx.scene.layout.VBox\ createStatsView()
+comment6.params=
+comment6.target=void\ updateAssignedRequestsTable()
+comment7.params=
+comment7.target=void\ updatePendingRequestsTable()
+comment8.params=
+comment8.target=void\ handleCompleteRequest()
+comment9.params=
+comment9.target=void\ handleCancelRequest()
+numComments=11

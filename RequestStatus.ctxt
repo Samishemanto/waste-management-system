@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=RequestStatus
+comment0.text=\r\n\ RequestStatus\ -\ Enumeration\ for\ different\ statuses\ of\ pickup\ requests\r\n
+comment1.params=displayName
+comment1.target=RequestStatus(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getDisplayName()
+comment3.params=
+comment3.target=java.lang.String\ toString()
+numComments=4

@@ -1,0 +1,5 @@
+.m2/ 
+*.class 
+*.jar 
+target/ 
+__pycache__/

@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=ResidentView
+comment0.text=\r\n\ ResidentView\ -\ JavaFX\ UI\ for\ the\ resident\ dashboard\r\n
+comment1.params=resident
+comment1.target=ResidentView(Resident)
+comment2.params=
+comment2.target=javafx.scene.layout.VBox\ createHeader()
+comment3.params=
+comment3.target=javafx.scene.layout.VBox\ createRequestsView()
+comment4.params=
+comment4.target=javafx.scene.layout.VBox\ createNewRequestView()
+comment5.params=
+comment5.target=javafx.scene.layout.VBox\ createPaymentHistoryView()
+comment6.params=priceLabel\ recyclableBinsField\ nonRecyclableBinsField
+comment6.target=void\ updatePrice(javafx.scene.text.Text,\ javafx.scene.control.TextField,\ javafx.scene.control.TextField)
+comment7.params=
+comment7.target=void\ updateRequestsTable()
+comment8.params=
+comment8.target=void\ handleCancelRequest()
+comment9.params=
+comment9.target=void\ handleSubmitReview()
+numComments=10
